@@ -1,11 +1,15 @@
-"""Minimal package entry point for the initial project scaffold."""
+"""Package entry point for the unified BugTrace CLI."""
 
 from __future__ import annotations
 
+import sys
+
 
 def main() -> None:
-    print("BugTrace scaffold is installed; module commands will be added by the team.")
+    from bugtrace.platform.cli import main as cli_main
+
+    raise SystemExit(cli_main())
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
