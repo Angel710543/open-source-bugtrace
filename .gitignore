@@ -22,6 +22,10 @@ data/processed/*
 !data/processed/.gitkeep
 data/traces/*
 !data/traces/.gitkeep
+data/reproductions/
+data/charts/
+data/demo/
+data/versions/
 
 # Editors and operating systems
 .vscode/

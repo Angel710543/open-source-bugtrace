@@ -26,8 +26,18 @@ dev = [
     "pytest-cov>=5.0",
 ]
 
+[project.scripts]
+bugtrace = "bugtrace.platform.cli:main"
+
 [tool.setuptools.packages.find]
 include = ["bugtrace*"]
+
+[tool.setuptools.package-data]
+bugtrace = [
+    "platform/templates/*.html",
+    "platform/static/*.css",
+    "platform/static/*.js",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
