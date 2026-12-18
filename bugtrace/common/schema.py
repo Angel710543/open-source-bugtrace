@@ -9,6 +9,8 @@ from typing import Any
 
 
 class RecordType(str, Enum):
+    COMMIT = "commit"
+    ISSUE = "issue"
     BUGFIX_LINK = "bugfix_link"
     STATIC_FINDING = "static_finding"
     CONSTRAINT_CASE = "constraint_case"
